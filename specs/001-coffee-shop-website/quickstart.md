@@ -40,6 +40,10 @@ npm run lint
 references, supported dietary labels, featured count, required notices, weekly/exception hours, local
 image paths, and excluded-scope fields.
 
+To preserve the approved minimal-dependency architecture, `npm run lint` is a dependency-free
+TypeScript compiler check using `tsc --noEmit --noUnusedLocals --noUnusedParameters`; no separate
+lint package or configuration file is required.
+
 ## Unit and contract tests
 
 ```powershell

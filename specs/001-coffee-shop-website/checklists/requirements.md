@@ -32,5 +32,9 @@
 ## Notes
 
 - Validation iteration 1 passed all 16 checklist items.
-- The specification remains a draft until the project owner completes human review and approval.
-- `$speckit-clarify` is the next workflow stage before planning.
+- Clarification completed on 2026-07-22 with five accepted answers integrated into the specification;
+  post-clarification revalidation found no regressions.
+- Post-plan revalidation completed on 2026-07-22 after implementation plan Draft 1 approval. The
+  specification remains technology-independent, all 27 functional requirements and 15 acceptance
+  criteria remain measurable and traceable, and the plan introduces no conflicting scope.
+- All 16 checklist items remain passing and task generation is unblocked.
